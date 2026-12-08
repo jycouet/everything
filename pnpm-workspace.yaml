@@ -15,7 +15,7 @@ catalogs:
 
  remult:
   remult: 3.4.1
-  firstly: 0.20.1
+  firstly: 0.22.0
 
  svelte:
   sv: 1.7.0
